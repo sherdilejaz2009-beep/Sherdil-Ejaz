@@ -1111,509 +1111,13 @@ body.light .cursor-glow {
     box-shadow:0 0 12px var(--accent);
 }
 
-/* =====================================================
-   16. RESPONSIVE: LAPTOPS
-===================================================== */
-
-@media(max-width:1150px) {
-    .nav-links {gap:15px;}
-    .nav-links a {font-size:11px;}
-    .hero-grid {gap:40px;}
-    .hero-title {font-size:clamp(52px,6vw,68px);}
-    .intro-grid {gap:45px;}
-    .education-wrap {gap:40px;}
-    .mindset-panel {gap:35px;padding:42px;}
+ width{: 92%; 
 }
-
-/* =====================================================
-   17. RESPONSIVE: TABLETS
-===================================================== */
-
-@media(max-width:900px) {
-    .site-header {
-        top:12px;
-        padding:0 3%;
-    }
-
-    .navbar {
-        min-height:65px;
-        padding:0 14px;
-    }
-
-    .menu-toggle {
-        display:grid;
-    }
-
-    .nav-links {
-        position:absolute;
-        top:calc(100% + 10px);
-        left:0;
-        right:0;
-        display:none;
-        flex-direction:column;
-        align-items:stretch;
-        gap:0;
-        padding:10px;
-        background:var(--surface);
-        border:1px solid var(--border);
-        border-radius:20px;
-        box-shadow:var(--shadow);
-        max-height:calc(100vh - 110px);
-        overflow-y:auto;
-        z-index:1001;
-    }
-
-    .nav-links.open {
-        display:flex;
-    }
-
-    .nav-links li {
-        width:100%;
-    }
-
-    .nav-links a {
-        display:block;
-        padding:14px;
-        font-size:13px;
-        border-radius:10px;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-        background:var(--card);
-    }
-
-    .nav-links a.active::after {
-        display:none;
-    }
-
-    .hero-grid {
-        grid-template-columns:1fr;
-        gap:35px;
-        text-align:center;
-    }
-
-    .about-hero {
-        min-height:auto;
-        padding-top:155px;
-        padding-bottom:110px;
-    }
-
-    .hero-copy {order:1;}
-    .hero-visual {order:2;}
-
-    .hero-label {
-        margin-left:auto;
-        margin-right:auto;
-    }
-
-    .hero-text {
-        margin-left:auto;
-        margin-right:auto;
-    }
-
-    .hero-buttons {
-        justify-content:center;
-    }
-
-    .hero-title {
-        font-size:clamp(48px,8vw,70px);
-    }
-
-    .hero-visual {
-        min-height:460px;
-    }
-
-    .intro-grid,
-    .education-wrap,
-    .mindset-panel {
-        grid-template-columns:1fr;
-        gap:35px;
-    }
-
-    .intro-side {
-        position:static;
-    }
-
-    .details-grid,
-    .journey-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-
-    .vision-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-
-    .vision-arrow {
-        display:none;
-    }
-
-    .footer-top {
-        flex-direction:column;
-        align-items:flex-start;
-    }
-}
-
-/* =====================================================
-   18. RESPONSIVE: SMALL TABLETS / LARGE PHONES
-===================================================== */
-
-@media(max-width:650px) {
-    .section {
-        padding:78px 0;
-    }
-
-    .container {
-        width:90%;
-    }
-
-    .section-heading {
-        margin-bottom:35px;
-    }
-
-    .section-title {
-        font-size:clamp(34px,8vw,48px);
-        letter-spacing:-1.8px;
-    }
-
-    .section-description {
-        font-size:14px;
-        line-height:1.8;
-    }
-
-    .hero-title {
-        font-size:clamp(43px,10vw,61px);
-        letter-spacing:-2.7px;
-    }
-
-    .hero-text {
-        font-size:14px;
-        line-height:1.85;
-    }
-
-    .hero-visual {
-        min-height:410px;
-    }
-
-    .portrait-frame {
-        width:280px;
-        max-width:75%;
-        height:365px;
-    }
-
-    .note-one {
-        left:0;
-        top:65px;
-    }
-
-    .note-two {
-        right:0;
-        bottom:40px;
-    }
-
-    .floating-note {
-        padding:12px 14px;
-    }
-
-    .floating-note strong {
-        font-size:13px;
-    }
-
-    .floating-note span {
-        font-size:9px;
-    }
-
-    .details-grid,
-    .journey-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr));
-        gap:13px;
-    }
-
-    .detail-card,
-    .journey-card {
-        padding:21px;
-    }
-
-    .journey-card {
-        min-height:245px;
-    }
-
-    .mindset-panel {
-        padding:30px 23px;
-        border-radius:24px;
-    }
-
-    .mindset-panel h3 {
-        font-size:30px;
-    }
-
-    .principles-grid {
-        grid-template-columns:1fr;
-    }
-
-    .about-cta {
-        padding:50px 20px;
-    }
-
-    .about-cta h2 {
-        font-size:clamp(32px,8vw,44px);
-    }
-
-    .footer {
-        margin-top:65px;
-    }
-
-    .footer-links {
-        gap:15px;
-    }
-
-    .footer-bottom {
-        flex-direction:column;
-        line-height:1.8;
-    }
-}
-
-/* =====================================================
-   19. RESPONSIVE: MOBILE
-===================================================== */
-
-@media(max-width:480px) {
-    .site-header {
-        top:9px;
-        padding:0 3%;
-    }
-
-    .navbar {
-        min-height:60px;
-        padding:0 10px;
-        border-radius:17px;
-        gap:7px;
-    }
-
-    .site-header.scrolled .navbar {
-        min-height:58px;
-    }
-
-    .logo {
-        font-size:13px;
-        gap:8px;
-    }
-
-    .logo-mark {
-        width:34px;
-        height:34px;
-        border-radius:11px;
-        font-size:13px;
-    }
-
-    .logo small {
-        font-size:7px;
-        letter-spacing:1px;
-    }
-
-    .nav-actions {
-        gap:5px;
-    }
-
-    .nav-control {
-        width:34px;
-        height:34px;
-        border-radius:10px;
-        font-size:12px;
-    }
-
-    .nav-links {
-        top:calc(100% + 8px);
-        border-radius:16px;
-    }
-
-    .about-hero {
-        padding-top:135px;
-        padding-bottom:90px;
-    }
-
-    .hero-grid {
-        gap:25px;
-    }
-
-    .hero-label {
-        font-size:10px;
-        letter-spacing:.3px;
-        padding:9px 12px;
-    }
-
-    .hero-title {
-        font-size:clamp(39px,10vw,49px);
-        letter-spacing:-2px;
-    }
-
-    .hero-text {
-        font-size:13px;
-    }
-
-    .hero-buttons {
-        flex-direction:column;
-        align-items:stretch;
-        width:100%;
-        max-width:330px;
-        margin:auto;
-    }
-
-    .hero-buttons .btn {
-        width:100%;
-    }
-
-    .hero-visual {
-        min-height:365px;
-    }
-
-    .portrait-frame {
-        width:245px;
-        height:320px;
-        max-width:72%;
-        border-radius:140px 140px 28px 28px;
-    }
-
-    .portrait-frame::before {
-        border-radius:150px 150px 35px 35px;
-    }
-
-    .note-one {
-        left:-3px;
-        top:48px;
-    }
-
-    .note-two {
-        right:-3px;
-        bottom:25px;
-    }
-
-    .floating-note {
-        padding:10px 11px;
-        border-radius:12px;
-    }
-
-    .floating-note strong {
-        font-size:11px;
-    }
-
-    .floating-note span {
-        font-size:8px;
-    }
-
-    .hero-scroll {
-        bottom:27px;
-        font-size:8px;
-        letter-spacing:1.3px;
-        gap:8px;
-    }
-
-    .scroll-line {
-        width:24px;
-    }
-
-    .section {
-        padding:65px 0;
-    }
-
-    .section-title {
-        font-size:35px;
-        letter-spacing:-1.5px;
-    }
-
-    .eyebrow {
-        font-size:10px;
-        letter-spacing:1.8px;
-    }
-
-    .intro-content p {
-        font-size:14px;
-        line-height:1.9;
-    }
-
-    .intro-highlight {
-        padding:20px;
-        font-size:17px;
-    }
-
-    .details-grid,
-    .journey-grid,
-    .vision-grid {
-        grid-template-columns:1fr;
-    }
-
-    .detail-card {
-        padding:23px;
-    }
-
-    .journey-card {
-        min-height:auto;
-    }
-
-    .journey-number {
-        margin-bottom:18px;
-    }
-
-    .education-item h3 {
-        font-size:20px;
-    }
-
-    .mindset-panel {
-        padding:25px 18px;
-    }
-
-    .mindset-panel h3 {
-        font-size:27px;
-    }
-
-    .mindset-point {
-        padding:14px;
-        gap:11px;
-    }
-
-    .mindset-point span {
-        font-size:12px;
-    }
-
-    .principle {
-        padding:19px;
-        gap:14px;
-    }
-
-    .about-cta {
-        padding:42px 17px;
-        border-radius:23px;
-    }
-
-    .about-cta h2 {
-        font-size:33px;
-        letter-spacing:-1.2px;
-    }
-
-    .about-cta p {
-        font-size:13px;
-    }
-
-    .footer-links {
-        gap:13px 17px;
-    }
-
-    .footer-links a {
-        font-size:11px;
-    }
-}
-
-/* =====================================================
-   20. EXTRA SMALL PHONES
-===================================================== */
-
-@media(max-width:360px) {
-    .container {
-        width:92%;
-    }
+    
 
     .navbar {
         padding:0 7px;
+        gap:5px;
     }
 
     .logo {
@@ -1624,6 +1128,7 @@ body.light .cursor-glow {
     .logo-mark {
         width:30px;
         height:30px;
+        font-size:11px;
     }
 
     .logo small {
@@ -1640,7 +1145,7 @@ body.light .cursor-glow {
     }
 
     .hero-title {
-        font-size:37px;
+        font-size:35px;
     }
 
     .hero-label {
@@ -1648,89 +1153,31 @@ body.light .cursor-glow {
     }
 
     .portrait-frame {
-        width:220px;
-        height:295px;
-    }
-
-    .note-one {
-        left:-5px;
-    }
-
-    .note-two {
-        right:-5px;
+        width:210px;
+        height:280px;
     }
 
     .floating-note {
-        padding:9px;
+        padding:8px;
     }
 
     .floating-note strong {
-        font-size:10px;
+        font-size:9px;
     }
-
-    .section-title {
-        font-size:32px;
-    }
-
-    .mindset-panel h3 {
-        font-size:24px;
-    }
-
-    .about-cta h2 {
-        font-size:29px;
-    }
-}
-
-/* =====================================================
-   21. TOUCH DEVICES & ACCESSIBILITY
-===================================================== */
-
-@media(hover:none), (pointer:coarse) {
-    .cursor-glow {
-        display:none !important;
-    }
-
-    .detail-card:hover,
-    .journey-card:hover,
-    .vision-card:hover,
-    .principle:hover {
-        transform:none;
-    }
-}
-
-@media(prefers-reduced-motion:reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration:.01ms !important;
-        animation-iteration-count:1 !important;
-        transition-duration:.01ms !important;
-        scroll-behavior:auto !important;
-    }
-
-    .reveal,
-    .reveal-left,
-    .reveal-right {
-        opacity:1;
-        transform:none;
-    }
-}
-
-
-
-
 
 /* =====================================================
    SHERDIL EJAZ — ABOUT PAGE
-   RESPONSIVE SYSTEM — PROJECTS PAGE STYLE
-   RESPONSIVE OVERRIDE SECTION
+   COMPLETE RESPONSIVE SYSTEM
+   Desktop • Laptop • Tablet • Mobile
 ===================================================== */
 
 /* GLOBAL RESPONSIVE SAFETY */
+
 html {
     width:100%;
     max-width:100%;
     overflow-x:clip;
+    scroll-padding-top:100px;
 }
 
 body {
@@ -1755,11 +1202,17 @@ iframe {
 .section,
 .about-hero,
 .hero-grid,
+.hero-copy,
+.hero-visual,
 .intro-grid,
+.intro-side,
+.intro-content,
 .details-grid,
 .education-wrap,
+.education-list,
 .journey-grid,
 .mindset-panel,
+.mindset-points,
 .vision-grid,
 .principles-grid,
 .footer-top,
@@ -1767,13 +1220,23 @@ iframe {
     min-width:0;
 }
 
-h1,h2,h3,p,a,span {
+h1,
+h2,
+h3,
+p,
+a,
+span {
     overflow-wrap:break-word;
 }
 
 button,
 .btn {
     max-width:100%;
+}
+
+.container {
+    width:min(1160px,90%);
+    margin-inline:auto;
 }
 
 /* =====================================================
@@ -1783,15 +1246,33 @@ button,
 @media(max-width:1100px) {
 
     .container {
-        width:90%;
+        width:92%;
     }
 
     .hero-grid {
-        gap:38px;
+        gap:35px;
     }
 
     .hero-title {
         font-size:clamp(48px,6vw,68px);
+        letter-spacing:-3px;
+    }
+
+    .hero-visual {
+        min-height:430px;
+    }
+
+    .portrait-frame {
+        width:min(330px,100%);
+        height:420px;
+    }
+
+    .note-one {
+        left:-10px;
+    }
+
+    .note-two {
+        right:-10px;
     }
 
     .intro-grid {
@@ -1823,10 +1304,10 @@ button,
 }
 
 /* =====================================================
-   TABLETS — 850px
+   TABLETS — 900px
 ===================================================== */
 
-@media(max-width:850px) {
+@media(max-width:900px) {
 
     .site-header {
         top:12px;
@@ -1843,7 +1324,8 @@ button,
         display:grid;
     }
 
-    /* Projects page style mobile navigation */
+    /* Mobile navigation */
+
     .nav-links {
         position:absolute;
         top:calc(100% + 10px);
@@ -1907,7 +1389,8 @@ button,
         display:none;
     }
 
-    /* Hero */
+    /* Hero layout */
+
     .about-hero {
         min-height:auto;
         padding:155px 0 100px;
@@ -1961,6 +1444,7 @@ button,
     }
 
     /* Main sections */
+
     .intro-grid,
     .education-wrap,
     .mindset-panel {
@@ -2080,6 +1564,8 @@ button,
         letter-spacing:1.8px;
     }
 
+    /* Hero */
+
     .about-hero {
         padding:135px 0 85px;
     }
@@ -2169,6 +1655,7 @@ button,
     }
 
     /* Story */
+
     .intro-content p {
         font-size:14px;
         line-height:1.9;
@@ -2180,6 +1667,7 @@ button,
     }
 
     /* Cards */
+
     .details-grid,
     .journey-grid,
     .vision-grid {
@@ -2200,6 +1688,7 @@ button,
     }
 
     /* Education */
+
     .education-list {
         padding-left:27px;
     }
@@ -2217,6 +1706,7 @@ button,
     }
 
     /* Mindset */
+
     .mindset-panel {
         padding:25px 18px;
         border-radius:22px;
@@ -2240,12 +1730,14 @@ button,
     }
 
     /* Principles */
+
     .principle {
         padding:19px;
         gap:14px;
     }
 
     /* CTA */
+
     .about-cta {
         padding:42px 17px;
         border-radius:23px;
@@ -2265,6 +1757,7 @@ button,
     }
 
     /* Footer */
+
     .footer {
         margin-top:60px;
     }
@@ -2544,6 +2037,7 @@ button,
 
 }
 
+   
 </style>
 </head>
 
@@ -3644,4 +3138,3 @@ if (finePointer.matches) {
 
 </body>
 </html>
-
